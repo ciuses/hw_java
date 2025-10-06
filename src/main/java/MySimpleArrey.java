@@ -16,9 +16,9 @@ public class MySimpleArrey {
             mynum[j] = myrandom.nextInt();
         }
         System.out.println(Arrays.toString(mynum));
-        System.out.println(Arrays.stream(mynum).max().getAsInt());
-        System.out.println(Arrays.stream(mynum).min().getAsInt());
+//        System.out.println(Arrays.stream(mynum).max().getAsInt());
+//        System.out.println(Arrays.stream(mynum).min().getAsInt());
         System.out.println(Arrays.stream(mynum).average().getAsDouble());
-        System.out.println(Arrays.stream(mynum).sum());
+//        System.out.println(Arrays.stream(mynum).sum());
     }
 }
