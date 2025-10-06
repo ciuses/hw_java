@@ -16,7 +16,7 @@ public class MyAlgoSort {
             myHugeList.add(myRandom.nextInt());
         }
 
-        System.out.println("До:" + myHugeList);
+        System.out.println("До: " + myHugeList);
         System.out.println(myHugeList.size());
 
         // алгоритмы сортировки
@@ -35,12 +35,11 @@ public class MyAlgoSort {
                     int swap = myHugeList.get(k);
                     myHugeList.set(k, myHugeList.get(k + 1));
                     myHugeList.set(k + 1, swap);
-
                 }
             }
         }
 
-        System.out.println("После:" + myHugeList);
+        System.out.println("После: " + myHugeList);
 
     }
 }
