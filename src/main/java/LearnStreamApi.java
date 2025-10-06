@@ -60,9 +60,8 @@ public class LearnStreamApi {
             System.out.println("ФИО: " + pers.getFIO() + " Зэпка: " + pers.getSalary());
         }
 
-        List<Employee> myEmployeeListSorted = new ArrayList<>();
 
-        myEmployeeListSorted = myEmployeeList.stream().sorted(Comparator.comparing(Employee::getSalary)).collect(Collectors.toList());
+        List<Employee> myEmployeeListSorted = myEmployeeList.stream().sorted(Comparator.comparing(Employee::getSalary)).toList();
 
         System.out.println("----------------------------------------------------------------");
         for (Employee persNew : myEmployeeListSorted) {
