@@ -9,17 +9,12 @@ public class MyHttpWork {
         CompletableFuture<HttpResponse<String>> response;
         try (HttpClient client = HttpClient.newHttpClient()) {
             HttpRequest request = HttpRequest.newBuilder()
-//                    .uri(URI.create("https://httpbin.org"))
                     .uri(URI.create("https://httpbin.org/headers"))
                     .build();
             response = client.sendAsync(request, HttpResponse.BodyHandlers.ofString());
         }
         response.thenAccept(resp ->
         {
-//            System.out.println("Response status code: " + resp.statusCode());
-//            System.out.println("Response body: " + resp.body());
-//            System.out.println("Headers: " + resp.headers());
-//            System.out.println("Headers: " + resp.headers().map());
             System.out.println(resp.headers().map());
         }).join();
 
