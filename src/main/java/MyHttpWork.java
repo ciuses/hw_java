@@ -16,10 +16,13 @@ public class MyHttpWork {
         }
         response.thenAccept(resp ->
         {
-            System.out.println("Response status code: " + resp.statusCode());
-            System.out.println("Response body: " + resp.body());
-            System.out.println("Headers: " + resp.headers());
+//            System.out.println("Response status code: " + resp.statusCode());
+//            System.out.println("Response body: " + resp.body());
+//            System.out.println("Headers: " + resp.headers());
+//            System.out.println("Headers: " + resp.headers().map());
+            System.out.println(resp.headers().map());
         }).join();
+
         response.exceptionally(e ->
         {
             System.out.println(e.getMessage());
