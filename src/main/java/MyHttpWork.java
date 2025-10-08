@@ -15,7 +15,8 @@ public class MyHttpWork {
         }
         response.thenAccept(resp ->
         {
-            System.out.println(resp.headers().map());
+//            System.out.println(resp.headers().map());
+            System.out.println(resp.headers());
         }).join();
 
         response.exceptionally(e ->
